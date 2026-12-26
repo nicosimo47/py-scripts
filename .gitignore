@@ -1,0 +1,7 @@
+# nicosimo47/py-scripts
+.vscode/
+coverage/
+.direnv/
+__pycache__/
+.venv/
+*.pyc
